@@ -17,7 +17,7 @@
       <pubDate>Tue, 05 Jul 2022 00:06:58 +0000</pubDate>
       
       <guid>/team/farshid/</guid>
-      <description>Web Page Resume (HTML) Resume (PDF)    I&amp;rsquo;m a Research Scientist with a strong technical background in HW/SW co-design and Edge AI. In summary I&amp;rsquo;m:
+      <description>Web Page    I&amp;rsquo;m a Research Scientist with a strong technical background in HW/SW co-design and Edge AI. In summary I&amp;rsquo;m:
  🧑‍🔬 A Research Scientist at Rain 🏗️ The creator of FedSim Simulator (https://fedsim.varnio.com) 💡 The first inventor of an international patent on Transfer Learning 🧐 A reviewer for top ML conferences like ECCV, CVPR, ICCV  and I have:</description>
     </item>
     
@@ -76,16 +76,6 @@ Ne verba patulosque numen vix libet Agitabitur signa lympha; non lacunae, mox cu
       
       <guid>/contact/</guid>
       <description></description>
-    </item>
-    
-    <item>
-      <title>Farshid Varno</title>
-      <link>/resume/farshid/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/resume/farshid/</guid>
-      <description>Intro I&amp;rsquo;m a Research Scientist with a strong technical background in HW/SW co-design and Edge AI. In summary I have:
- 5+ years experience as AI Research Scientist 1 years experience as Data Scientist 2+ years experience as FPGA Engineer/RTL Designer  Experience Research &amp;amp; Industry Research Scientist, Rain August 2023&amp;ndash;present, Montreal, Canada  Design and emulation of digital hardware units to work in the next generation of Rain&amp;rsquo;s Compute-In-Memory (CIM) technology (optimized for LLMs, Convs, etc.</description>
     </item>
     
   </channel>
